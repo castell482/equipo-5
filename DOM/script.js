@@ -109,17 +109,12 @@ function renderProducts(){
         card.className = 'product-card';
 
         card.innerHTML = `
-        <img src="${prod.img}" alt="${prod.name}" 
-        style = width: 100%;
-        height:150px;
-        object-fit: cover;
-        border-radius:5px;
-        >
+        <img src="${prod.img}" alt="${prod.name}">
         <h3>${prod.name}</h3>
         <p><strong>Precio: </strong>$${prod.price}</p>
         ${isAdmin ?`
             <button class ="btn-edit" onclick= "editProduct(${index})">Editar</button>
-            <button class ="btn-delete" onclick= "deleteProduct(${index})">Delete</button>`:''
+            <button class ="btn-delete" onclick= "deleteProduct(${index})">Borrar</button>`:''
             }
             `;
 
