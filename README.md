@@ -6,3 +6,7 @@ Este documento contiene la explciacion de ciclo, bucles con if switch case, for 
 4. metodos
 5. DOM
 
+credenciales: 
+ usuario = admin
+contraseña = administrador
+
